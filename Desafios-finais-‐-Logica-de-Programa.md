@@ -1,4 +1,6 @@
 Welcome to the Logica-JS-projeto-final-T6ONE wiki!
+
+
 // Desafios finais
 
 // Crie um programa que utilize o console.log para exibir uma mensagem de boas-vindas.
